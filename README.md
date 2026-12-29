@@ -1,16 +1,21 @@
-## Hi there 👋
+Abdullah Siddiqui
 
-<!--
-**AbdullahSiddiqui-Ilm/AbdullahSiddiqui-Ilm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science student at the University of Leicester, focused on backend engineering with Java and Spring Boot. Looking for graduate software engineering roles.
 
-Here are some ideas to get you started:
+Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Employee Management System Secure REST API for managing employees, with role-based access and OpenAPI documentation. Java Spring Boot Spring Security Spring Data JPA MySQL
+
+Saira Clinical Support Platform (in progress) Retrieval-augmented generation system that finds relevant medical information using hybrid search, vector embeddings and knowledge graphs. FastAPI PostgreSQL Redis React TypeScript
+
+Private Cloud and Multi-Agent Platform Private cloud hosting a distributed, containerised multi-agent application, with support for horizontal scaling.
+
+Cricket Fixtures Manager Web app I built to manage fixtures in my role as a cricket club's fixtures secretary.
+
+Skills
+Languages: Java, Python, SQL, JavaScript, TypeScript, C
+Backend: Spring Boot, Spring Security, Hibernate, FastAPI, Express.js
+Databases: MySQL, PostgreSQL, Redis
+Frontend: React
+Tools: Git, Linux, Docker, Kubernetes, AWS, Azure, GCP
 -->
